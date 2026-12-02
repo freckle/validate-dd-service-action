@@ -1,7 +1,7 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    addressable (2.9.1)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     bigdecimal (3.2.3)
     diff-lcs (1.6.2)
@@ -9,7 +9,7 @@ GEM
     json-schema (6.0.0)
       addressable (~> 2.8)
       bigdecimal (~> 3.1)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     rake (13.3.0)
     rspec (3.13.1)
       rspec-core (~> 3.13.0)
